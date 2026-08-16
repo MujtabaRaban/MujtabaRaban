@@ -1,10 +1,24 @@
-👋 Hi, I'm Mujtaba
-Software Engineer based in Saudi Arabia, focused on building scalable web and mobile applications.
+# Hi, I'm Mujtaba 👋
 
-Tech: React, TypeScript, Flutter, C#, Python, REST APIs, PostgreSQL, Firebase
+**Software Engineer | Full-Stack Developer**
 
-I'm interested in backend engineering, distributed systems, cloud infrastructure, and building reliable software.
+Software Engineer based in Saudi Arabia, focused on building reliable and scalable web and mobile applications.
 
-🔭 Currently improving my backend and systems engineering skills
+### Tech Stack
+
+`C#` `TypeScript` `JavaScript` `Python` `Java`  
+`React` `Flutter` `Node.js` `REST APIs`  
+`PostgreSQL` `Firebase` `Git` `Docker`
+
+### Currently
+
+- 🔧 Building full-stack applications and backend services
+- 📚 Improving my backend and distributed systems skills
+- ☁️ Exploring cloud infrastructure and scalable architectures
+- 🧩 Interested in reliable, maintainable software
+
+### Education
+
+🎓 **B.E. Software Engineering — KFUPM, 2024**
+
 📍 Saudi Arabia
-🎓 Software Engineering — KFUPM
